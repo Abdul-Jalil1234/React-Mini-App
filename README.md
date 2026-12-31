@@ -1,4 +1,5 @@
 # People Directory: React demo
+App on vercel live link: https://react-mini-app-eight.vercel.app/
 
 This is a small React app with a phone number login(a mock login), a searchable list of people and a detail page for the people.
 Data comes from [JSONPlaceholder](https://jsonplaceholder.typicode.com).
